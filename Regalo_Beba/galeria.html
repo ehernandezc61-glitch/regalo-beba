@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Nuestros Recuerdos ❤️</title>
+
+<style>
+
+body{
+
+margin:0;
+
+background:#111;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+height:100vh;
+
+flex-direction:column;
+
+font-family:'Segoe UI',sans-serif;
+
+}
+
+img{
+
+width:90%;
+
+max-width:450px;
+
+height:65vh;
+
+object-fit:cover;
+
+border-radius:20px;
+
+box-shadow:0 0 25px rgba(255,255,255,.15);
+
+}
+
+#frase{
+
+color:white;
+
+text-align:center;
+
+font-size:20px;
+
+line-height:1.6;
+
+padding:20px;
+
+max-width:500px;
+
+}
+
+button{
+
+margin-top:10px;
+
+padding:15px 25px;
+
+border:none;
+
+border-radius:30px;
+
+background:#ff5d87;
+
+color:white;
+
+font-size:16px;
+
+cursor:pointer;
+
+transition:.3s;
+
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<img id="foto" src="imagenes/foto1.jpg">
+
+<p id="frase">
+
+🎡 Nuestro día en el IRTRA 💙
+<br>
+Uno de esos días que quisiera volver a vivir una y otra vez.
+
+</p>
+
+<button onclick="siguiente()">
+
+Siguiente ❤️
+
+</button>
+
+<script>
+
+let actual = 1;
+
+const frases = [
+
+"🎡 Nuestro día en el IRTRA 💙<br>Uno de esos días que quisiera volver a vivir una y otra vez.",
+
+"🎄 Ir a verte en vísperas de Navidad ❤️<br>Sin duda fue uno de mis regalos favoritos de ese año.",
+
+"🍝 Una de nuestras tantas salidas por lasaña ❤️<br>Y curiosamente nunca me cansaba de repetirlas contigo.",
+
+"😂 De las muchas veces que fuimos a Castor's ✨<br>Donde terminábamos riéndonos de cualquier cosa.",
+
+"🎓 La primera vez que fui a verte a la universidad ❤️<br>Todavía recuerdo lo emocionado que estaba ese día.",
+
+"🌟 Nuestro paseo por Miraflores 💙<br>Porque a veces lo único que necesitábamos era pasar tiempo juntos.",
+
+"📚 Y una de tantas veces que fui a verte ❤️<br>Porque cualquier excusa era buena si significaba pasar un rato contigo."
+
+];
+
+function siguiente(){
+
+actual++;
+
+if(actual <= 7){
+
+document.getElementById("foto").src =
+"imagenes/foto" + actual + ".jpg";
+
+document.getElementById("frase").innerHTML =
+frases[actual - 1];
+
+}
+else{
+
+document.body.innerHTML = `
+
+<div style="
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+flex-direction:column;
+background:#111;
+color:white;
+text-align:center;
+padding:30px;
+font-family:Segoe UI;
+">
+
+<h1>💙 Gracias por cada recuerdo 💙</h1>
+
+<p style="font-size:22px;line-height:1.8;">
+Todavía guardo todos con mucho cariño ❤️ Pero no te vayas aún...
+</p>
+
+</div>
+
+`;
+
+setTimeout(() => {
+
+window.location.href = "carta.html";
+
+}, 3000);
+
+}
+
+}
+
+</script>
+
+</body>
+</html>

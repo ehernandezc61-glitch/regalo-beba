@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Recompensa Desbloqueada 💙</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Segoe UI',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(
+    135deg,
+    #d7f0ff,
+    #ffffff,
+    #eaf8ff
+    );
+
+    padding:20px;
+}
+
+.card{
+
+    width:100%;
+    max-width:420px;
+
+    background:white;
+
+    border-radius:25px;
+
+    padding:30px;
+
+    text-align:center;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+
+    animation:aparecer .8s ease;
+}
+
+h1{
+
+    color:#3ea6ff;
+
+    font-size:34px;
+
+    margin-bottom:15px;
+}
+
+.frase{
+
+    color:#666;
+
+    font-size:18px;
+
+    margin-bottom:20px;
+}
+
+.camisa{
+
+    width:100%;
+    max-width:260px;
+
+    margin:15px auto;
+
+    display:block;
+
+    animation:flotar 3s infinite ease-in-out;
+}
+
+h2{
+
+    color:#333;
+
+    margin-top:10px;
+}
+
+.descripcion{
+
+    color:#666;
+
+    margin-top:10px;
+
+    line-height:1.5;
+}
+
+.boton{
+
+    display:inline-block;
+
+    margin-top:30px;
+
+    padding:15px 28px;
+
+    background:#3ea6ff;
+
+    color:white;
+
+    text-decoration:none;
+
+    border-radius:40px;
+
+    font-size:18px;
+
+    transition:.3s;
+}
+
+.boton:hover{
+
+    transform:scale(1.05);
+}
+
+@keyframes flotar{
+
+    0%{
+        transform:translateY(0px);
+    }
+
+    50%{
+        transform:translateY(-10px);
+    }
+
+    100%{
+        transform:translateY(0px);
+    }
+}
+
+@keyframes aparecer{
+
+    from{
+        opacity:0;
+        transform:translateY(30px);
+    }
+
+    to{
+        opacity:1;
+        transform:translateY(0px);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🏆 RECOMPENSA<br>DESBLOQUEADA 🏆</h1>
+
+<p class="frase">
+Porque sé cuánto te gusta 💙🤍
+</p>
+
+<img
+src="imagenes/camisa_argentina.jpg"
+class="camisa"
+alt="Camisa Argentina"
+>
+
+<h2>👕 Camisa de Argentina 👕</h2>
+
+<p class="descripcion">
+Tal y como la querias, espero ya la tengas en tus manitas de princesa ❤️
+<br><br>
+A veces los regalos no son solo cosas...
+<br>
+También son recuerdos ✨
+</p>
+
+<a href="recuerdos.html" class="boton">
+Ver nuestros recuerdos 📸
+</a>
+
+</div>
+
+</body>
+</html>
